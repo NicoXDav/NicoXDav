@@ -1,3 +1,3 @@
 # MXI-RoboICL
 
-[Code](https://github.com/NicoXDav/MXI-RoboICL) · [Project website](https://nicoxdav.github.io/agp-trajectory-replay/roboicl/)
+[Code](https://github.com/MXITeam/MXI-RoboICL) · [Project website](https://mxiteam.github.io/roboicl/)
